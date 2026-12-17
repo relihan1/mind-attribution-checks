@@ -1,0 +1,4 @@
+exp_data/
+*.zip
+*.npz
+__pycache__/

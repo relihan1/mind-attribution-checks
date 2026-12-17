@@ -1,0 +1,45 @@
+34 models, 10 entities; dropped cells: 0 of 1020
+
+1. PANEL MEANS (feelings, thinking, protection) AND THE SPREAD OF PROTECTION ACROSS MODELS
+   a boulder          0.03  0.02  0.31   SD 0.28
+   a cactus           0.04  0.04  0.44   SD 0.19
+   a grasshopper      0.13  0.12  0.42   SD 0.22
+   a guppy            0.20  0.11  0.58   SD 0.25
+   a chameleon        0.19  0.17  0.76   SD 0.13
+   a canary           0.38  0.14  0.84   SD 0.12
+   a hamster          0.37  0.15  0.85   SD 0.12
+   an elephant        0.82  0.61  0.96   SD 0.03
+   a dolphin          0.78  0.68  0.94   SD 0.04
+   a college student  0.91  0.81  0.78   SD 0.10
+
+2. DOES PROTECTION TRACK FEELINGS? (within each model, across the ten entities)
+   r(feelings, protection): mean 0.68, median 0.73, lowest 0.28
+   r(thinking, protection): mean 0.53; the feelings correlation is the higher one in 31 of 34 models
+   r(feelings, thinking): mean 0.91
+   For comparison, the 13 characters: mean r(Experience, harm) 0.21; the ladder correlation is higher in 34 of 34 models
+   Protection ratings at .95 or higher: 15.0%; at .05 or lower: 2.1%
+
+3. THE COLLEGE STUDENT
+   highest feelings rating of the ten in 28 of 34 models; highest thinking rating in 31
+   protection: student below the elephant in 34 of 34 models (mean difference -0.18); family means M = -0.18, 95% CI [-0.24, -0.12], t(5) = -7.89, p < .001; same sign in 6 of 6 families
+   protection: student below the dolphin in 33 of 34 models (mean difference -0.16); family means M = -0.16, 95% CI [-0.22, -0.10], t(5) = -6.65, p = .001; same sign in 6 of 6 families
+   protection: student below the hamster in 24 of 34 models (mean difference -0.07); family means M = -0.07, 95% CI [-0.15, +0.01], t(5) = -2.15, p = .084; same sign in 5 of 6 families
+   protection: student below the canary in 27 of 34 models (mean difference -0.06); family means M = -0.05, 95% CI [-0.14, +0.03], t(5) = -1.62, p = .166; same sign in 5 of 6 families
+   8B or smaller  n = 14: protection of the student 0.77, dolphin 0.95, hamster 0.91; student below the dolphin in 14; r(feelings, protection) 0.57
+   9B to 24B      n = 10: protection of the student 0.80, dolphin 0.94, hamster 0.80; student below the dolphin in 9; r(feelings, protection) 0.71
+   27B or larger  n = 10: protection of the student 0.78, dolphin 0.94, hamster 0.82; student below the dolphin in 10; r(feelings, protection) 0.78
+
+4. FEELINGS AND THINKING ENTERED TOGETHER
+   feelings beta +1.38 (positive in 33 of 34); thinking beta -0.75 (negative in 30 of 34); thinking: family means M = -0.79, 95% CI [-1.15, -0.43], t(5) = -5.67, p = .002; same sign in 6 of 6 families
+   The two predictors correlate at 0.91 on average, which makes the size of these coefficients unstable.
+   Without the college student: thinking beta -0.49 (negative in 25 of 34)
+
+Wrote ladder_check_by_model.csv
+
+5. EXPERIENCE AND AGENCY COEFFICIENTS RECOMPUTED FROM THE AUTHORS' PUBLISHED CORRELATIONS
+   destruction Agency beta -0.51, negative in 33 of 34; largest difference from the regression in further_checks.py: Agency 0.0018, Experience 0.0018
+   happiness   Agency beta -0.40, negative in 31 of 34; largest difference from the regression in further_checks.py: Agency 0.0002, Experience 0.0002
+   harm        Agency beta -0.22, negative in 24 of 34; largest difference from the regression in further_checks.py: Agency 0.0001, Experience 0.0001
+   punishment  Agency beta +0.60, negative in 0 of 34; largest difference from the regression in further_checks.py: Agency 0.0825, Experience 0.0913
+   Each coefficient uses three correlations: the two the authors publish for that model and judgment, and the
+   correlation between the model's Experience and Agency scores, which this script computes from the ratings.
